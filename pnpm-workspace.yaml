@@ -1,0 +1,4 @@
+# Packages that may run scripts while installing. Neither needs to.
+allowBuilds:
+  '@parcel/watcher': false
+  '@scarf/scarf': false
